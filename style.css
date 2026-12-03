@@ -12,7 +12,6 @@ nav a:hover { color: #fff; }
 main { max-width: 1000px; margin: auto; padding: 0 20px; }
 section { padding: 56px 0; border-bottom: 1px solid #1e293b; }
 .hero { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
-.hero img { border-radius: 24px; object-fit: cover; border: 1px solid #334155; }
 .status { color: #4ade80; font-size: 0.9rem; }
 .status::before { content: "● "; }
 h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); line-height: 1.15; }
@@ -35,14 +34,12 @@ article a { margin-top: auto; }
 .botao, article { transition: transform 0.2s, border-color 0.2s; }
 .botao:hover, article:hover { transform: translateY(-4px); border-color: #7dd3fc; }
 .hero > div { animation: entrar 0.6s both; }
-.hero img { animation: entrar 0.6s 0.15s both; }
 @keyframes entrar { from { opacity: 0; transform: translateY(16px); } }
 
 footer { padding: 28px 20px; text-align: center; color: #64748b; }
 
 @media (max-width: 700px) {
-  .hero { flex-direction: column-reverse; align-items: flex-start; }
-  .hero img { width: 160px; height: 160px; }
+  
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
