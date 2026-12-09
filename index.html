@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-tema="claro">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio</title>
-  <meta name="description" content="Portfólio.">
+  <meta name="description" content="Portfólio interativo em 3D.">
+  <meta name="theme-color" content="#05060d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,65 +18,38 @@
   <div id="toast" role="status"></div>
 
   <header class="topo">
-    <div class="topo-in">
-      <a class="marca" id="marca" href="#inicio"></a>
-      <nav class="menu" id="menu" aria-label="Seções">
-        <a href="#sobre">Sobre</a>
-        <a href="#links">Redes</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <div class="ferramentas">
-        <span class="relogio" id="relogio"></span>
-        <button id="tema" type="button" aria-label="Alternar tema claro e escuro" data-cursor="tema"><span></span></button>
-      </div>
-    </div>
+    <a class="marca" id="marca" href="#inicio" data-cursor="topo"></a>
+    <span class="contador" id="contador"></span>
   </header>
+  <nav class="pontos" id="pontos" aria-label="Seções"></nav>
 
-  <main class="container">
-    <section id="inicio" class="sec hero">
-      <div class="hero-texto">
-        <p class="mini rev" id="etiqueta"></p>
-        <h1 id="nome" data-letras></h1>
-        <p class="subtitulo rev" id="titulo"></p>
-        <p class="bio rev" id="bio"></p>
-        <div class="acoes rev">
-          <a class="botao cheio magnetico" href="#links" data-cursor="ir">Ver redes</a>
-          <a class="botao magnetico" href="#contato" data-cursor="ir">Contato</a>
-        </div>
-      </div>
-      <a class="rolar rev" href="#sobre">Role para baixo ↓</a>
+  <main>
+    <section id="inicio" class="sec hero" data-nome="Início">
+      <p class="mini" id="etiqueta"></p>
+      <h1 id="nome" data-letras></h1>
+      <p class="subtitulo" id="titulo"></p>
+      <p class="dica" id="dica"></p>
+      <a class="rolar" href="#sobre" data-cursor="descer">Role ↓</a>
     </section>
 
-    <section id="sobre" class="sec">
-      <p class="mini rotulo rev">01 — Sobre</p>
-      <div class="conteudo">
-        <h2 class="rev" id="sobreTitulo">Da máquina ao sistema.</h2>
-        <p class="texto rev" id="sobre-texto"></p>
-        <ul class="linhas rev" id="servicos"></ul>
-      </div>
+    <section id="sobre" class="sec" data-nome="O que eu faço">
+      <p class="mini">01 — O que eu faço</p>
+      <ul class="palavras" id="servicos"></ul>
+      <p class="descricao" id="descricao"></p>
     </section>
 
-    <section id="links" class="sec">
-      <p class="mini rotulo rev">02 — Redes</p>
-      <div class="conteudo">
-        <h2 class="rev">Onde me encontrar.</h2>
-        <div class="linhas rev" id="listaLinks"></div>
-      </div>
+    <section id="links" class="sec" data-nome="Redes">
+      <p class="mini">02 — Redes</p>
+      <div class="cartoes" id="listaLinks"></div>
     </section>
 
-    <section id="contato" class="sec">
-      <p class="mini rotulo rev">03 — Contato</p>
-      <div class="conteudo">
-        <h2 class="rev">Vamos conversar?</h2>
-        <button class="email rev" id="copiar" type="button" data-cursor="copiar"></button>
-      </div>
+    <section id="contato" class="sec" data-nome="Contato">
+      <p class="mini">03 — Contato</p>
+      <h2 id="conversar" data-letras>Vamos conversar?</h2>
+      <button class="email magnetico" id="copiar" type="button" data-cursor="copiar"></button>
+      <footer class="rodape"><span>© <span id="ano"></span> <span id="assinatura"></span></span><a href="#inicio" data-cursor="topo">Topo ↑</a></footer>
     </section>
   </main>
-
-  <footer class="rodape container">
-    <span>© <span id="ano"></span> <span id="assinatura"></span></span>
-    <a href="#inicio" data-cursor="topo">Voltar ao topo ↑</a>
-  </footer>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
