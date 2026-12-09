@@ -3,81 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Andrei | Desenvolvedor de Software</title>
-  <meta name="description" content="Portfólio de Andrei, desenvolvedor de software.">
+  <title>Portfólio 3D</title>
+  <meta name="description" content="Portfólio interativo em 3D.">
+  <meta name="theme-color" content="#05060d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Troque tudo que está [entre colchetes] e os "seuusuario" -->
+  <canvas id="cena" aria-hidden="true"></canvas>
+  <div id="progresso" aria-hidden="true"></div>
+  <div id="anel" class="anel" aria-hidden="true"></div>
+
+  <div id="carregando" role="status">
+    <div class="barra"><span></span></div>
+    <p>Carregando experiência 3D…</p>
+  </div>
+
   <header class="topo">
-    <a href="#inicio" class="marca">Andrei</a>
-    <nav>
+    <a class="marca" id="marca" href="#inicio"></a>
+    <nav aria-label="Seções">
       <a href="#sobre">Sobre</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#projetos">Projetos</a>
+      <a href="#links">Redes</a>
       <a href="#contato">Contato</a>
     </nav>
   </header>
 
   <main>
-    <section id="inicio" class="hero">
-      <div>
-        <p class="status">Disponível para oportunidades</p>
-        <h1>Andrei</h1>
-        <h2>Desenvolvedor de Software</h2>
-        <div class="botoes">
-          <a class="botao principal" href="curriculo.pdf" download>Baixar currículo</a>
-          <a class="botao" href="https://github.com/dpiscionerii" target="_blank" rel="noopener">GitHub</a>
-          <a class="botao" href="https://www.linkedin.com/in/andrei-piscioneri-7317a8387" target="_blank" rel="noopener">LinkedIn</a>
+    <section id="inicio" class="sec hero">
+      <div class="hero-texto">
+        <p class="etiqueta revelar" id="etiqueta"></p>
+        <h1 class="revelar" id="nome"></h1>
+        <h2 class="revelar" id="titulo"></h2>
+        <p class="bio revelar" id="bio"></p>
+        <div class="botoes revelar">
+          <a class="botao principal" href="#links">Ver minhas redes</a>
+          <a class="botao" href="#contato">Falar comigo</a>
         </div>
       </div>
+      <a class="rolar" href="#sobre" aria-label="Rolar para baixo"><span></span>Role para explorar</a>
     </section>
 
-    <section id="sobre">
-      <h3>Sobre mim</h3>
-      <p>Sou estudante de Análise e Desenvolvimento de Sistemas, com foco na criação de sites e sistemas para empresas e comércios. Tenho conhecimentos em hardware e software, o que me ajuda a entender os problemas de forma completa, do equipamento à aplicação.</p>
+    <section id="sobre" class="sec">
+      <p class="etiqueta revelar">O que eu faço</p>
+      <h3 class="revelar">Da máquina ao sistema.</h3>
+      <div class="grade revelar" id="servicos"></div>
     </section>
 
-    <section id="habilidades">
-      <h3>Habilidades</h3>
-      <ul class="tags">
-        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>GitHub</li>
-      </ul>
+    <section id="links" class="sec">
+      <p class="etiqueta revelar">Redes</p>
+      <h3 class="revelar">Me encontre por aqui.</h3>
+      <div class="grade links revelar" id="listaLinks"></div>
     </section>
 
-    <section id="projetos">
-      <h3>Projetos</h3>
-      <div class="grade">
-        <article>
-          <h4>Portfólio pessoal</h4>
-          <p>Site responsivo para apresentar meu perfil e meus projetos.</p>
-          <small>HTML • CSS • JavaScript</small>
-          <a href="https://github.com/seuusuario/meus-links" target="_blank" rel="noopener">Ver código →</a>
-        </article>
-        <article>
-          <h4>[Nome do projeto 2]</h4>
-          <p>[Qual problema resolve e o que você fez.]</p>
-          <small>[Tecnologias]</small>
-          <a href="https://github.com/seuusuario" target="_blank" rel="noopener">Ver código →</a>
-        </article>
-        <article>
-          <h4>[Nome do projeto 3]</h4>
-          <p>[Qual problema resolve e o que você fez.]</p>
-          <small>[Tecnologias]</small>
-          <a href="https://github.com/seuusuario" target="_blank" rel="noopener">Ver código →</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="contato">
-      <h3>Contato</h3>
-      <p>Vamos conversar sobre uma oportunidade?</p>
-      <div class="botoes">
-        <a class="botao principal" href="mailto:seuemail@exemplo.com">Enviar e-mail</a>
-        <a class="botao" href="https://www.linkedin.com/in/seuusuario" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
+    <section id="contato" class="sec fim">
+      <p class="etiqueta revelar">Contato</p>
+      <h3 class="revelar">Vamos conversar?</h3>
+      <p class="bio revelar">Tem um projeto, uma ideia ou quer só trocar uma ideia? Me chama.</p>
+      <div class="botoes revelar" id="botoesContato"></div>
+      <footer>© <span id="ano"></span> <span id="assinatura"></span></footer>
     </section>
   </main>
-  <footer>Seu Nome • Desenvolvedor de Software</footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
