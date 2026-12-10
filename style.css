@@ -135,3 +135,7 @@ body.mouse, body.mouse a, body.mouse button, body.mouse li, body.mouse .cartao {
   html { scroll-behavior: auto; }
   .letra, .rev { transition: none; translate: none; opacity: 1; transform: none; }
 }
+
+/* sem seleção de texto ao clicar/arrastar */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+#cena { -webkit-user-drag: none; }
