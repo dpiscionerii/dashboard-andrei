@@ -14,11 +14,12 @@ window.CONFIG = {
     { titulo: "Hardware", texto: "Conhecimento em hardware para entender o equipamento por trás do sistema." },
   ],
 
-  // Suas redes (copie uma linha para adicionar outra)
+  // Suas redes (copie uma linha para adicionar outra).
+  // As cores seguem a paleta do site. Se quiser uma cor fixa num card, acrescente, por exemplo, cor: "#ff4d9d"
   links: [
-    { titulo: "Instagram", texto: "@d.piscionerii", url: "https://www.instagram.com/d.piscionerii", cor: "#ff4d9d" },
-    { titulo: "TikTok",    texto: "@dreizadass",    url: "https://www.tiktok.com/@dreizadass",      cor: "#00c8ff" },
-    { titulo: "GitHub",    texto: "dpiscionerii",   url: "https://github.com/dpiscionerii",          cor: "#7c6cff" },
-    { titulo: "Currículo", texto: "Baixar PDF",     url: "curriculo.pdf", cor: "#34f5a1", baixar: true },
+    { titulo: "Instagram", texto: "@d.piscionerii", url: "https://www.instagram.com/d.piscionerii" },
+    { titulo: "TikTok",    texto: "@dreizadass",    url: "https://www.tiktok.com/@dreizadass" },
+    { titulo: "GitHub",    texto: "dpiscionerii",   url: "https://github.com/dpiscionerii" },
+    { titulo: "Currículo", texto: "Baixar PDF",     url: "curriculo.pdf", baixar: true },
   ],
 };
