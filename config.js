@@ -5,7 +5,7 @@ window.CONFIG = {
   nome: "Andrei Piscioneri",
   etiqueta: "Olá, eu sou",
   titulo: "Estudante de Análise e Desenvolvimento de Sistemas",
-  email: "seuemail@exemplo.com", // deixe "" para esconder o botão de e-mail
+  email: "piscioneriandrei@gmail.com", // deixe "" para esconder o botão de e-mail
 
   // Passe o mouse (ou toque) em cada palavra: a forma 3D muda junto
   servicos: [
