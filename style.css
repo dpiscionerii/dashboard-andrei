@@ -47,3 +47,16 @@ body.girando,body.girando *{cursor:grabbing!important}
 #toast{box-shadow:0 12px 30px -12px rgba(0,0,0,.6)}
 #toast:before{box-shadow:none}
 .menu{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 24px 60px -14px rgba(0,0,0,.7)}
+
+/* ===== Ainda mais clean ===== */
+.vinheta,.dicas,.rolar,.contador{display:none!important}
+#nome .palavra:nth-child(2) .letra,#conversar .palavra:nth-child(2) .letra{background:none!important;-webkit-text-fill-color:currentColor;color:#9fb0c8}
+h1,h2{font-size:clamp(2.6rem,6.4vw,5.4rem);font-weight:500;letter-spacing:-.04em;line-height:1}
+.subtitulo{color:#aab3c5;font-size:clamp(1rem,1.4vw,1.15rem)}
+.palavras .pal{font-size:clamp(2rem,5.2vw,4rem);line-height:1.12;color:rgba(232,236,245,.6)}
+.palavras .ico{display:none}
+.mini{font-size:.74rem;color:#8f9bb0}
+.cartao{min-height:164px}
+.cartao h3{font-size:1.4rem}
+.rodape{margin-top:10vh}
+@media(max-width:800px){.palavras .pal{font-size:clamp(2.2rem,11vw,3.4rem)}}
