@@ -101,9 +101,27 @@
     const ab = el("a", "btn btn-azul"); ab.href = r.url; ab.target = "_blank"; ab.rel = "noopener";
     ab.append(document.createTextNode("Abrir perfil no " + r.titulo), svg("ext")); corpo.appendChild(ab);
     if (r.id === "github") github(r, corpo, topo, h, bio, ab);
-    else if (!r.bio && !nums) corpo.appendChild(el("p", "aviso", "Veja fotos, vídeos e novidades direto no perfil."));
+    else embutir(r, corpo);
     history.replaceState(null, "", "#" + r.id);
     mostrar($("#painel"), true);
+  }
+  /* perfil real do Instagram e do TikTok (embed oficial; precisa de internet e perfil público) */
+  function embutir(r, corpo) {
+    const box = el("div", "embed"); box.appendChild(el("p", "carregando", "Carregando perfil..."));
+    corpo.appendChild(box);
+    if (r.id === "instagram") {
+      const f = el("iframe"); f.src = "https://www.instagram.com/" + r.usuario + "/embed"; f.title = "Perfil de " + r.usuario + " no Instagram";
+      f.loading = "lazy"; f.setAttribute("allowtransparency", "true"); f.scrolling = "no"; f.className = "embed-ig";
+      f.addEventListener("load", () => { const c = box.querySelector(".carregando"); if (c) c.remove(); });
+      box.appendChild(f);
+    } else {
+      const q = el("blockquote", "tiktok-embed"); q.setAttribute("cite", r.url); q.setAttribute("data-unique-id", r.usuario); q.setAttribute("data-embed-type", "creator");
+      q.style.cssText = "max-width:780px;min-width:288px;margin:0";
+      const sec = el("section"); const a = el("a", "", "@" + r.usuario); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; sec.appendChild(a); q.appendChild(sec); box.appendChild(q);
+      const old = document.getElementById("tt-embed"); if (old) old.remove();
+      const sc = el("script"); sc.id = "tt-embed"; sc.async = true; sc.src = "https://www.tiktok.com/embed.js"; document.body.appendChild(sc);
+      setTimeout(() => { const c = box.querySelector(".carregando"); if (c) c.remove(); }, 4000);
+    }
   }
   async function github(r, corpo, topo, h, bio, ab) {
     const ld = el("p", "carregando", "Carregando dados do GitHub..."); corpo.appendChild(ld);

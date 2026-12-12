@@ -88,6 +88,7 @@ h1 span+span{color:var(--mudo)}
 .repos strong{display:block;font-weight:600}
 .repos span{display:block;color:var(--mudo);font-size:.88rem}
 .repos em{font-style:normal;color:var(--mudo);font-size:.82rem}
+.embed{margin-top:24px;min-height:120px}.embed-ig{display:block;width:100%;height:640px;border:1px solid var(--linha);border-radius:12px;background:#fff}.embed .carregando{margin:0 0 10px}
 .aviso{margin-top:22px;color:var(--mudo);font-size:.92rem}
 .carregando{margin-top:18px;color:var(--mudo)}
 
